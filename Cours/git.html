@@ -45,16 +45,23 @@
         <h2>retour en arriere</h2>
         <p>revoir comment était le code avant <code>git checkout [idducommit]</code></p>
         <p>revenir sur la branche courante git checkout master <code>git checkout master</code></p>
-        <p>revenir sur un etat original d'un fichier <code>git checkout [numero commit a laquel fichier ok] [chemin fichier]</code></p>
+        <p>revenir sur un etat original d'un fichier
+            <code>git checkout [numero commit a laquel fichier ok] [chemin fichier]</code></p>
         <p>Annuler un commit particulier précédant <code>git revert [id du commit]</code></p>
-        <p>Annuler un add <code>git reset HEAD [chemin du fichier]</code>code>git reset -- [chemin du fichier]</code></p>
+        <p>Annuler un add <code>git reset HEAD [chemin du fichier]</code>code>git reset -- [chemin du fichier]</code>
+        </p>
         <p>Annuler tous les add <code>gite reset --hard</code></p>
         <p>Annuler tous commit depuis n<code>git reset HEAD^(nbretour 1 retour =^) --hard </code></p>
     </section>
     <section>
         <h2>Branche/h2>
-        <p>Créer une branche <code>git branch [nom branche]</code></p>
-        <p>Changer de branche <code>git checkout [nom branche]</code></p>
+            <p>Créer une branche <code>git branch [nom branche]</code></p>
+            <p>Changer de branche <code>git checkout [nom branche]</code></p>
+            <p>Mettre la branche sur une autre branche aller sur la branch sur laquelle on veux fusinner <code>git merge [nom branche]</code></p>
+            <p>Supprimer une branche <code>git branch -d [nom branche]</code></p>
+            <p>Modifier le commit fichier ou nom <code>git commit --amend</code></p>
+            <p>mettre les commit sur la branche principale aussi aller sur la branche qui va etre renvoyé <code>git rebase [branche destination]</code>puis  <code>git merge [nom branche]</code></p>
+            <p>mettre les commit sur la branche principale aussi aller sur la branche qui va etre renvoyé interactive <code>git rebase -i [branche destination]</code>puis  <code>git merge [nom branche]</code></p>
     </section>
 
 
